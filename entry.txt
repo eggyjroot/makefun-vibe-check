@@ -1,0 +1,1 @@
+Our codebase gives off 'haunted house, excellent lighting' — everything works, nobody knows why, and the basement function has no door, only a comment that says 'do not knock.'
